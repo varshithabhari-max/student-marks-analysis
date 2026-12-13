@@ -1,0 +1,8 @@
+{
+  "name": "EduTrack – Student Performance Analytics Dashboard",
+  "description": "Smart student marks analysis and academic performance dashboard with interactive visualizations, editable grading scales, CSV/Excel import, intelligent cohort insights, and PDF/CSV student report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
